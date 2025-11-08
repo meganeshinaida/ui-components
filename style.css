@@ -7,6 +7,14 @@ body{
     background-color: #302244;
     border: 1px solid transparent;
     border-image: linear-gradient(to bottom right,green 25%,red 50%,orange 75%,yellow 100%);
+	   /* position: relative; */
+   padding: 20px; /* Adjust for border thickness */
+   border-radius: 30px; /* Rounded corners */
+	 -webkit-mask:
+       linear-gradient(#000 0 0) content-box,
+       linear-gradient(#000 0 0);
+   -webkit-mask-composite: xor;
+   mask-composite: exclude;
     border-image-slice: 1;
     height: 500px;
     margin: 20px auto;
@@ -17,6 +25,13 @@ body{
     justify-content: center;
     align-items: center;
 
+}
+box {
+   position: relative;
+   padding: 20px; /* Adjust for border thickness */
+   border-radius: 30px; /* Rounded corners */
+   background: linear-gradient(45deg, red, blue); /* Gradient border */
+  
 }
 .section{
     position: relative;
@@ -112,7 +127,7 @@ body{
   background-repeat: no-repeat;
 }
 .item:hover {
-  flex: 2;
+  /* flex: 2; */
   border-radius: 10px;
   border: 2px solid orange;
   box-shadow:  0 0 0 2px orange;
